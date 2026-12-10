@@ -1,0 +1,18 @@
+[Desktop Entry]
+Type=Application
+Name=Aerivex Downloader
+GenericName=Media Downloader
+Comment=High-performance native media downloader and stream engine powered by Rust Tokio
+Exec=aerivex %U
+Icon=com.aerivex.downloader
+Terminal=false
+Categories=Network;FileTransfer;
+MimeType=x-scheme-handler/aerivex;
+Keywords=download;video;audio;media;stream;youtube;ffmpeg;
+StartupWMClass=aerivex
+StartupNotify=true
+Actions=OpenDownloads;
+
+[Desktop Action OpenDownloads]
+Name=Open Downloads Directory
+Exec=aerivex --open-downloads
